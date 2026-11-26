@@ -1,0 +1,22 @@
+import { BttQuestion } from '../../types/schema';
+import { ROAD_SIGNS_MANDATORY_PROHIBITORY_QUESTIONS } from './part1/road-signs-mandatory-prohibitory';
+import { ROAD_SIGNS_WARNING_INFO_QUESTIONS } from './part1/road-signs-warning-info';
+import { ROAD_MARKINGS_BUS_LANES_QUESTIONS } from './part1/road-markings-bus-lanes';
+import { SIGNALS_POLICE_DRIVER_QUESTIONS } from './part1/signals-police-driver';
+import { LICENCES_DIPS_LAWS_QUESTIONS } from './part1/licences-dips-laws';
+
+export {
+  ROAD_SIGNS_MANDATORY_PROHIBITORY_QUESTIONS,
+  ROAD_SIGNS_WARNING_INFO_QUESTIONS,
+  ROAD_MARKINGS_BUS_LANES_QUESTIONS,
+  SIGNALS_POLICE_DRIVER_QUESTIONS,
+  LICENCES_DIPS_LAWS_QUESTIONS,
+};
+
+export const RULES_AND_SIGNS_QUESTIONS: BttQuestion[] = [
+  ...ROAD_SIGNS_MANDATORY_PROHIBITORY_QUESTIONS,
+  ...ROAD_SIGNS_WARNING_INFO_QUESTIONS,
+  ...ROAD_MARKINGS_BUS_LANES_QUESTIONS,
+  ...SIGNALS_POLICE_DRIVER_QUESTIONS,
+  ...LICENCES_DIPS_LAWS_QUESTIONS,
+];

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#DC2626"/>
+  <path d="M32 10L54 48H10L32 10Z" fill="#FFFFFF" stroke="#991B1B" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M32 18L47.5 44.5H16.5L32 18Z" fill="none" stroke="#DC2626" stroke-width="3.2" stroke-linejoin="round"/>
+  <text x="32" y="41.5" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="11.5" fill="#111827">SG</text>
+  <rect x="14" y="51" width="36" height="8" rx="4" fill="#111827"/>
+  <text x="32" y="57.2" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="6.5" letter-spacing="0.8" fill="#FBBF24">BTT 90%</text>
+</svg>

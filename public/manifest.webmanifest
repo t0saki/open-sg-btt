@@ -1,0 +1,17 @@
+{
+  "name": "Open SG BTT · 新加坡BTT通关宝典",
+  "short_name": "Open SG BTT",
+  "description": "Open-source Singapore Basic Theory Test (BTT) & China-to-Singapore driving licence conversion study suite.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#dc2626",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
